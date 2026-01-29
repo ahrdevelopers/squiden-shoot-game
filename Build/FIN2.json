@@ -1,0 +1,17 @@
+{
+"companyName": "Games 4 Me",
+"productName": "Squiden Shoot Game",
+"productVersion": "0.2",
+"dataUrl": "FIN2.data.unityweb",
+"wasmCodeUrl": "FIN2.wasm",
+"wasmFrameworkUrl": "FIN2.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "FIN2.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.3f1"
+}
